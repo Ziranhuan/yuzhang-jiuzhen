@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a7268"/><stop offset="1" stop-color="#2c4a42"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35524a"/><stop offset="1" stop-color="#263b35"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" fill="url(#bg)"/>
+  <ellipse cx="150" cy="382" rx="95" ry="16" fill="#000" opacity="0.22"/>
+  <circle cx="150" cy="215" r="105" fill="#fff" opacity="0.07"/>
+  <!-- 低马尾 -->
+  <path d="M214 122 C 240 136 244 180 226 206 C 234 172 228 142 204 130 Z" fill="#241d1a"/>
+  <!-- 身体：深色大衣 -->
+  <path d="M150 234 C 106 240 86 274 82 330 L 82 378 L 218 378 L 218 330 C 214 274 194 240 150 234 Z" fill="url(#coat)"/>
+  <path d="M150 240 L 142 378 L 158 378 Z" fill="#1c2b27"/>
+  <circle cx="150" cy="270" r="4" fill="#c9a15c"/>
+  <circle cx="150" cy="298" r="4" fill="#c9a15c"/>
+  <!-- 左臂抱文件夹 -->
+  <path d="M96 260 C 78 276 72 298 80 318" stroke="#263b35" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <rect x="64" y="286" width="52" height="40" rx="5" fill="#e8dcc2" transform="rotate(-12 90 306)"/>
+  <line x1="72" y1="300" x2="108" y2="290" stroke="#8a7a5a" stroke-width="3" transform="rotate(-12 90 306)"/>
+  <line x1="74" y1="308" x2="110" y2="298" stroke="#8a7a5a" stroke-width="3" transform="rotate(-12 90 306)"/>
+  <!-- 右臂插兜 -->
+  <path d="M204 260 C 222 278 226 300 218 320" stroke="#263b35" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <!-- 头 -->
+  <circle cx="150" cy="150" r="74" fill="#f6e3cd"/>
+  <circle cx="78" cy="158" r="12" fill="#f6e3cd"/>
+  <circle cx="222" cy="158" r="12" fill="#f6e3cd"/>
+  <!-- 中分短发 -->
+  <path d="M78 140 C 78 92 222 92 222 140 C 214 116 186 104 150 104 C 114 104 86 116 78 140 Z" fill="#241d1a"/>
+  <path d="M144 104 L 156 104 L 152 128 Z" fill="#3a2f2a"/>
+  <!-- 圆眼镜 -->
+  <circle cx="122" cy="158" r="16" fill="none" stroke="#2b2320" stroke-width="4"/>
+  <circle cx="178" cy="158" r="16" fill="none" stroke="#2b2320" stroke-width="4"/>
+  <line x1="138" y1="156" x2="162" y2="156" stroke="#2b2320" stroke-width="4"/>
+  <circle cx="122" cy="160" r="5" fill="#2b2320"/>
+  <circle cx="178" cy="160" r="5" fill="#2b2320"/>
+  <ellipse cx="100" cy="180" rx="11" ry="7" fill="#d98a78" opacity="0.5"/>
+  <ellipse cx="200" cy="180" rx="11" ry="7" fill="#d98a78" opacity="0.5"/>
+  <!-- 平嘴 -->
+  <line x1="138" y1="198" x2="162" y2="198" stroke="#8a5a48" stroke-width="4.5" stroke-linecap="round"/>
+  <ellipse cx="120" cy="114" rx="20" ry="10" fill="#fff" opacity="0.22" transform="rotate(-14 120 114)"/>
+</svg>

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>豫章酒镇 · 人气排行</title>
+  <meta name="description" content="豫章酒镇人气排行：为你喜爱的角色投上一票，查看热度排行榜。" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* 登录态确认前隐藏内容，避免未登录闪现 */
+    body.vote-guard { visibility: hidden; }
+
+    /* ---------- 投票页布局 ---------- */
+    .vote-wrap { max-width: 1100px; margin: 0 auto; }
+
+    /* 模块A：人气投票卡片区 */
+    .vote-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .vote-card {
+      background: rgba(255, 255, 255, 0.55);
+      border: 1.5px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 14px 14px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      transition: all 0.2s;
+      display: flex; flex-direction: column; align-items: center; gap: 10px;
+    }
+    .vote-card:hover { transform: translateY(-3px); border-color: var(--gold); }
+    .vote-card.mine { border-color: var(--red); box-shadow: 0 8px 24px rgba(181, 64, 47, 0.28); }
+    .vote-card img {
+      width: 132px; height: 132px; object-fit: cover;
+      border-radius: 10px; border: 2px solid var(--gold-soft);
+      background: var(--paper-2);
+    }
+    .vote-card .v-name { font-size: 18px; letter-spacing: 3px; font-weight: 700; }
+    .vote-card .v-count { font-size: 12px; color: var(--ink-soft); letter-spacing: 1px; }
+    .vote-card .btn { width: 100%; }
+
+    /* 模块B：热度排行榜 */
+    .rank-list { display: flex; flex-direction: column; gap: 10px; }
+    .rank-item {
+      display: flex; align-items: center; gap: 14px;
+      background: rgba(255, 255, 255, 0.5);
+      border: 1px solid var(--line); border-radius: 10px;
+      padding: 10px 16px;
+    }
+    .rank-item .r-no {
+      width: 34px; height: 34px; display: grid; place-items: center;
+      border-radius: 8px; font-weight: 700; letter-spacing: 1px;
+      background: rgba(43, 35, 32, 0.08); color: var(--ink-soft); font-size: 15px;
+    }
+    .rank-item img {
+      width: 46px; height: 46px; object-fit: cover;
+      border-radius: 8px; border: 1.5px solid var(--gold-soft); background: var(--paper-2);
+    }
+    .rank-item .r-name { font-size: 16px; letter-spacing: 2px; font-weight: 700; }
+    .rank-item .r-votes { margin-left: auto; font-size: 14px; color: var(--ink-soft); letter-spacing: 1px; }
+    .rank-item .r-votes b { font-size: 20px; color: var(--red-deep); margin-right: 2px; }
+    /* 前三名高亮 */
+    .rank-item.top1 { border-color: var(--gold); background: linear-gradient(90deg, rgba(201, 161, 92, 0.22), rgba(255,255,255,0.5)); }
+    .rank-item.top1 .r-no { background: linear-gradient(160deg, var(--gold), #b08a45); color: #fff; }
+    .rank-item.top2 .r-no { background: linear-gradient(160deg, #9aa3ad, #6e7887); color: #fff; }
+    .rank-item.top3 .r-no { background: linear-gradient(160deg, #c6824e, #9c5f33); color: #fff; }
+    .rank-item.top2, .rank-item.top3 { border-color: rgba(201, 161, 92, 0.55); }
+
+    .vote-tip {
+      font-size: 12.5px; color: var(--ink-soft); letter-spacing: 1px;
+      padding: 8px 0 2px;
+    }
+  </style>
+</head>
+<body class="vote-guard">
+  <div id="bg-grain" aria-hidden="true"></div>
+  <header id="topbar">
+    <a class="brand" href="/#/">
+      <span class="brand-mark">酒</span>
+      <span class="brand-name">豫章酒镇</span>
+      <span class="brand-sub">AI 居民自主生活的南昌米酒小镇</span>
+    </a>
+    <nav id="nav">
+      <a href="/#/">首页</a>
+      <a href="/#/create">创建居民</a>
+      <a href="/#/studio">形象工坊</a>
+      <a href="/#/signs">命签</a>
+      <a href="/#/records">今日记录</a>
+      <a href="/#/sim">一日模拟</a>
+      <a href="/vote.html" class="active">人气排行</a>
+      <a href="/#/diary">日记</a>
+      <a href="/#/compare">镇报对照</a>
+      <a href="/#/result">今日成果</a>
+    </nav>
+  </header>
+  <main id="app">
+    <div class="vote-wrap">
+      <div class="page-head">
+        <h1>人气排行</h1>
+        <span class="sub">为喜爱的角色投上一票 · 每个账号仅可投票一次</span>
+      </div>
+
+      <!-- 模块A：人气投票卡片区 -->
+      <section>
+        <div class="page-head" style="margin-top:8px">
+          <h2 style="font-size:19px;letter-spacing:3px">投票卡片区</h2>
+        </div>
+        <p class="vote-tip" id="vote-tip">点击卡片下方按钮，为你支持的角色投票。</p>
+        <div class="vote-grid" id="vote-grid"></div>
+      </section>
+
+      <!-- 模块B：热度排行榜 -->
+      <section style="margin-top:34px">
+        <div class="page-head">
+          <h2 style="font-size:19px;letter-spacing:3px">热度排行榜</h2>
+          <span class="sub">按票数实时排序</span>
+        </div>
+        <div class="rank-list" id="rank-list"></div>
+      </section>
+    </div>
+  </main>
+  <footer id="footer">
+    <span>概念演示 · 无真实交易 · 全内容为 AIGC 辅助生成并经人工校订</span>
+    <span id="footer-meta"></span>
+  </footer>
+  <div id="toast-wrap"></div>
+
+  <!-- 登录态守卫（经典脚本先执行）：未登录直接跳转登录页 -->
+  <script>
+    (function () {
+      fetch('/api/me').then(function (r) {
+        if (r.status === 401) location.replace('/login.html');
+      }).catch(function () { /* 网络异常交由模块脚本处理 */ });
+    })();
+  </script>
+
+  <script type="module">
+    import { getVoteRank, submitVote } from '/js/api.js';
+
+    const MEDALS = ['🥇', '🥈', '🥉'];
+
+    function toast(msg) {
+      const wrap = document.getElementById('toast-wrap');
+      const el = document.createElement('div');
+      el.className = 'toast';
+      el.textContent = msg;
+      wrap.appendChild(el);
+      setTimeout(() => { el.style.opacity = '0'; el.style.transition = 'opacity .4s'; }, 3400);
+      setTimeout(() => el.remove(), 3900);
+      while (wrap.children.length > 4) wrap.firstElementChild.remove();
+    }
+
+    function esc(s) {
+      return String(s == null ? '' : s).replace(/[&<>"']/g, c =>
+        ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    // 渲染模块A：投票卡片
+    function renderCards(characters, voted) {
+      const grid = document.getElementById('vote-grid');
+      grid.innerHTML = characters.map(c => `
+        <div class="vote-card${voted === c.id ? ' mine' : ''}">
+          <img src="${esc(c.img)}" alt="${esc(c.name)}">
+          <div class="v-name">${esc(c.name)}</div>
+          <div class="v-count">当前票数：${c.voteCount}</div>
+          <button class="btn btn-primary sm" data-id="${esc(c.id)}" ${voted ? 'disabled' : ''}>投 票</button>
+        </div>
+      `).join('');
+      grid.querySelectorAll('button[data-id]').forEach(btn => {
+        btn.addEventListener('click', () => doVote(btn.dataset.id));
+      });
+    }
+
+    // 渲染模块B：热度排行榜（前三名高亮）
+    function renderRank(characters) {
+      const list = document.getElementById('rank-list');
+      list.innerHTML = characters.map((c, i) => `
+        <div class="rank-item top${i + 1}">
+          <span class="r-no">${i < 3 ? MEDALS[i] : i + 1}</span>
+          <img src="${esc(c.img)}" alt="${esc(c.name)}">
+          <span class="r-name">${esc(c.name)}</span>
+          <span class="r-votes"><b>${c.voteCount}</b>票</span>
+        </div>
+      `).join('');
+    }
+
+    // 提交投票
+    async function doVote(characterId) {
+      const result = await submitVote(characterId);
+      if (result && result.ok) {
+        toast(result.message || '投票成功');
+        render(result.characters, result.voted);
+      } else {
+        toast((result && result.error) || '投票失败，请稍后重试');
+        // 可能是重复投票等服务端校验，刷新一次最新状态
+        const data = await getVoteRank();
+        if (data && data.ok) render(data.characters, data.voted);
+      }
+    }
+
+    // 整体渲染（已投票：全部按钮置灰禁用）
+    function render(characters, voted) {
+      renderCards(characters, voted);
+      renderRank(characters);
+      const tip = document.getElementById('vote-tip');
+      if (voted) {
+        const mine = (characters || []).find(c => c.id === voted);
+        tip.textContent = `您已完成投票${mine ? `，支持的是「${mine.name}」` : ''}。每个账号仅可投票一次。`;
+      } else {
+        tip.textContent = '点击卡片下方按钮，为你支持的角色投票。';
+      }
+    }
+
+    // 初始化
+    (async function init() {
+      const data = await getVoteRank();
+      document.body.classList.remove('vote-guard'); // 登录态确认后显示内容
+      if (!data || !data.ok) {
+        document.getElementById('vote-grid').innerHTML =
+          '<p style="color:var(--ink-soft)">排行榜加载失败，请刷新重试。</p>';
+        return;
+      }
+      render(data.characters, data.voted);
+      const foot = document.getElementById('footer-meta');
+      if (foot && data.username) foot.textContent = `当前用户：${data.username}`;
+    })();
+  </script>
+</body>
+</html>

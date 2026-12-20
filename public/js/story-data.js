@@ -1,0 +1,70 @@
+// 《周二，长案归谁？》案卷。时刻、排班与补贴是本案设定。
+export const SLOTS = ["morning", "noon", "dusk"];
+export const EXPLORE_PLACES = [
+  {id: "jiaofang",name: "陈家作坊",people: ["chen", "bai"],x: 1328,y: 386,intro: "长案还没收，白露的笔记压在竹篓下。先看看这里的人怎样一起学手艺。"},
+  {id: "library",name: "图书室",people: ["gu"],x: 905,y: 408,intro: "迁建草图摊在桌上，顾一夜正在核对留白处。带着作坊里看到的问题来读它。"},
+  {id: "sanliang",name: "三两居",people: ["luo", "su"],x: 960,y: 330,intro: "罗三两把账本压在手边。他愿意聊忙闲，谈到私下的事却停住了。"},
+];
+
+export const EXPLORE_ACTIONS = [
+  {id: "bench",place: "jiaofang",label: "问白露，长案旁的小凳给谁坐",kind: "观察物件",who: "bai",needs: [],cost: 1,slots: ["morning"],
+    reply: "白露拿走凳子上的签到簿。“周二十点我和师傅就在甲案两边。你看，两道磨痕。”",
+    clue: {id: "space",title: "两个人的长案",text: "陈家只有一张师徒合用的甲案。周二十点练出甑到拌曲，桌面要摆满竹匾。"} },
+  {id: "chen",place: "jiaofang",label: "问陈守酿：学徒平时怎样跟着学？",kind: "追问人物",who: "chen",needs: ["space"],cost: 1,slots: ["morning", "noon"],
+    reply: "“你看见那张小凳了。”陈守酿翻开课表，“每周二、四，白露来跟我学。搬不搬都能谈，这两段时间得接上。”",
+    clue: {id: "lessons",title: "师徒的旧课表",text: "每周二、四上午十点上课。白露和师傅都要在场。"} },
+  {id: "bai",place: "jiaofang",label: "跟白露去借后院做临时教室",kind: "出示线索",who: "bai",needs: [],requires: ["teaching-continuity"],cost: 2,slots: ["dusk"],
+    reply: "白露晃了晃刚借来的钥匙。“后院空房，周二、四十点，师傅说照旧。”",
+    clue: {id: "continuity",title: "白露补写的传习安排",text: "白露借到后院空房，师徒周二、四十点照常上课，修缮期间沿用。"} },
+  {id: "blueprint",place: "library",label: "翻到迁建草图背面的开放日排班",kind: "观察物件",who: "gu",needs: [],cost: 1,slots: ["morning", "noon"],
+    reply: "顾一夜把纸翻过来。“周二十点，甲案签到。下午三点，白露到街口带队。”",
+    clue: {id: "plan",title: "开放日排班与迁建草图",text: "草图只画一张甲案。周二十点兼作签到台，十五点白露在街口领队。接待补贴公示每场封顶八十元。"} },
+  {id: "gu",place: "library",label: "约顾一夜和师徒到新址摆案复核",kind: "交叉求证",who: "gu",needs: [],requires: ["space-terms"],cost: 2,slots: ["dusk"],
+    reply: "“明早摆一次案。你、我？”顾一夜摇头，“师徒两人和我，三个人签。”",
+    clue: {id: "checklist",title: "顾一夜的复核清单",text: "顾一夜明早带师徒在新址摆案，核完双人工位与签到分区，三人签字后再排搬期。"} },
+  {id: "schedule",place: "library",label: "把商户时段与师徒课表放在一起核对",kind: "比对记录",who: "gu",needs: [],requires: ["shared-hours"],cost: 1,slots: ["dusk"],
+    reply: "顾一夜用两种颜色标时段：“上课时留给师徒，空闲时段再开放。”两张表上的冲突被圈出，一份能商量的共用日程开始成形。",
+    clue: {id: "shared",title: "错开时段的共用日程",text: "顾一夜画出错峰日程，周二、四上课，周三下午接待，尚缺接待人。"} },
+  {id: "ledger",place: "sanliang",label: "翻看柜台上的营业记录",kind: "观察物件",who: "luo",needs: [],cost: 1,slots: ["morning", "noon"],
+    reply: "罗三两把两页账并在一起。“平时二十六单，上回接团十四单，每单约十元。你帮我看看，这一趟差多少？”",
+    clue: {id: "hours",title: "商户的忙闲记录",text: "同一时段通常有二十六单，上次接团时十四单，平均每单十元。周三下午店里清闲。"} },
+  {id: "luo",place: "sanliang",label: "让罗三两自己选接待班次",kind: "出示线索",who: "luo",needs: ["plan", "hours"],cost: 1,slots: ["noon", "dusk"],trustDelta: {luo: 1},
+    reply: "“让我挑？那就周三下午。第一周我来街口接人。”",
+    clue: {id: "host",title: "罗三两的接待承诺",text: "罗三两愿意在第一周周三下午接待，避开饭点。"} },
+  {id: "su",place: "sanliang",label: "给苏小满看课表，商量一场开放日",kind: "追问人物",who: "su",needs: ["lessons"],cost: 1,slots: ["noon", "dusk"],
+    reply: "苏小满把周二、四划去。“我和师徒说好了，周三下午再约客人。”",
+    clue: {id: "visitors",title: "苏小满的开放日约定",text: "苏小满与师徒确认周三下午可开放，负责约客和收反馈。"} },
+  {id: "trace-cool",place: "jiaofang",who: "bai",slots: ["morning"],cost: 1,needs: ["space"],label: "看白露把米端到哪儿",kind: "现场求证",
+    reply: "白露把竹匾往甲案上一搁，刚好铺满。“出甑，摊凉，再拌曲。你看签到簿还能搁哪儿？”",
+    clue: {id: "cool-note",title: "甲案上的竹匾",text: "白露把竹匾往甲案上一搁，刚好铺满。“出甑，摊凉，再拌曲。你看签到簿还能搁哪儿？”"} },
+  {id: "watch-vat",place: "jiaofang",who: "chen",slots: ["noon"],cost: 2,needs: [],label: "陪陈守酿核下一班的值守记录",kind: "现场求证",
+    reply: "陈守酿指着下周二那一栏。“下午三点，白露在缸房记这一批。谁到场谁签，替班这格还空着。”",
+    clue: {id: "vat-log",title: "缸房值守簿",text: "陈守酿指着下周二那一栏。“下午三点，白露在缸房记这一批。谁到场谁签，替班这格还空着。”"} },
+  {id: "ask-shift",place: "jiaofang",who: "bai",slots: ["noon"],cost: 1,needs: ["vat-log"],label: "请白露讲清那一栏记什么",kind: "现场求证",
+    reply: "“发酵有变化，得有人在场看。咱家约好，那一栏谁看谁签。”",
+    clue: {id: "watch-note",title: "白露的交班笔记",text: "“发酵有变化，得有人在场看。咱家约好，那一栏谁看谁签。”"} },
+  {id: "settle-luo-ledger",place: "sanliang",who: "luo",slots: ["noon"],cost: 2,needs: ["hours"],label: "帮罗三两算清客流账",kind: "现场求证",trustDelta: {luo: 1},
+    reply: "“少了十二单，约一百二十元流水。先别写成亏了一百二，成本还没扣。”",
+    clue: {id: "balance",title: "少掉的十二单",text: "“少了十二单，约一百二十元流水。先别写成亏了一百二，成本还没扣。”"} },
+  {id: "redact",place: "sanliang",who: "luo",slots: ["morning", "dusk"],cost: 1,needs: ["hours"],label: "把带店名的底联还给罗三两",kind: "现场求证",trustDelta: {luo: 1},
+    reply: "罗三两把底联收回抽屉。“你只抄合计，这我就放心了。”",
+    clue: {id: "receipt",title: "退回的底联",text: "罗三两把底联收回抽屉。“你只抄合计，这我就放心了。”"} },
+  {id: "ask-luo-private-floor",place: "sanliang",who: "luo",slots: ["dusk"],cost: 1,needs: ["balance"],label: "等打烊后，问对方私下怎么谈",kind: "现场求证",requiresTrust: {luo: 2},private: true,
+    reply: "“说好别点我的名。开发商私下说，一场接待补贴可以谈到一百二。会上那八十，怎么就封顶了？”",
+    clue: {id: "private-floor",title: "打烊后的私下报价",text: "“说好别点我的名。开发商私下说，一场接待补贴可以谈到一百二。会上那八十，怎么就封顶了？”"} },
+  {id: "read-notice",place: "library",who: "gu",slots: ["dusk"],cost: 1,needs: [],label: "抄下顾一夜留存的补贴公示",kind: "现场求证",
+    reply: "顾一夜指着末行。“接待补贴每场八十元封顶。谁来接，还没填。”",
+    clue: {id: "notice",title: "公示的八十元",text: "顾一夜指着末行。“接待补贴每场八十元封顶。谁来接，还没填。”"} },
+];
+
+export const INFERENCE_RULES = [
+  {id: "space-terms",clues: ["space", "plan"],title: "补上师徒共用空间",text: "新址方案可以写入师徒共用操作空间，并安排现场复核。",supports: ["renew"]},
+  {id: "shared-hours",clues: ["lessons", "hours"],title: "错开课程与开放日",text: "教学与来访可以错开时段，共用空间也能照常运转。",supports: ["trial"]},
+  {id: "teaching-continuity",clues: ["lessons", "plan"],title: "为传习安排过渡空间",text: "课表与迁建草图合在一起，能落实修缮或搬迁期间的上课地点。",supports: ["keep"]},
+  {id: "trial-plan",clues: ["host", "visitors"],title: "排出第一周试点安排",text: "首周周三下午，罗三两街口接待，苏小满约客，避开周二、四课程，收反馈后复盘。",supports: ["trial"]},
+];
+
+export const IRON_RULES = [
+  {id: "iron-cooling-space",title: "甲案的第二份差事",clues: ["space", "plan"],field: "cool-note",step: "cool",topic: "nantai",sourceIds: ["nanchang"],text: "蒸熟后要摊凉，再拌曲。周二十点，这张唯一的甲案按课表交给师徒。签到簿放哪儿？"},
+  {id: "iron-watch",title: "白露的两个三点",clues: ["vat-log", "plan"],field: "watch-note",step: "ferment",sourceIds: ["nanchang"],text: "这班要到缸房观察发酵、签记录。同一刻白露还在街口领队，替班栏里怎么连个名字都没有？"},
+];

@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" shape-rendering="crispEdges" font-family="serif">
+  <!-- ================= 酒镇 · 俯视像素世界 (1200x800) ================= -->
+  <defs>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#83ab6c"/><stop offset="1" stop-color="#74a05f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#grass)"/>
+  <!-- 草地杂色斑点 -->
+  <g fill="#7ba364">
+    <rect x="60" y="40" width="14" height="8"/><rect x="300" y="70" width="18" height="8"/><rect x="520" y="36" width="12" height="8"/>
+    <rect x="880" y="60" width="16" height="8"/><rect x="1080" y="90" width="14" height="8"/><rect x="160" y="680" width="18" height="8"/>
+    <rect x="420" y="720" width="14" height="8"/><rect x="760" y="700" width="16" height="8"/><rect x="1020" y="660" width="14" height="8"/>
+    <rect x="60" y="380" width="12" height="8"/><rect x="1150" y="330" width="12" height="8"/><rect x="620" y="120" width="14" height="8"/>
+  </g>
+  <g fill="#8db577">
+    <rect x="120" y="110" width="16" height="8"/><rect x="380" y="150" width="12" height="8"/><rect x="700" y="90" width="14" height="8"/>
+    <rect x="950" y="140" width="16" height="8"/><rect x="240" y="620" width="14" height="8"/><rect x="560" y="660" width="16" height="8"/>
+    <rect x="900" y="600" width="12" height="8"/><rect x="1120" y="520" width="14" height="8"/><rect x="80" y="520" width="14" height="8"/>
+  </g>
+  <!-- ================= 涌泉河（左下） ================= -->
+  <path d="M0 560 C 120 545 200 580 260 640 C 320 700 420 740 520 760 L 520 800 L 0 800 Z" fill="#5f9fc4"/>
+  <path d="M0 560 C 120 545 200 580 260 640 C 320 700 420 740 520 760 L 520 772 C 420 752 316 710 254 650 C 198 594 116 560 0 574 Z" fill="#7db8d8"/>
+  <g stroke="#a8d4e8" stroke-width="4" fill="none" opacity="0.75">
+    <path d="M60 620 q 20 -8 40 0 q 20 8 40 0"/>
+    <path d="M140 668 q 20 -8 40 0 q 20 8 40 0"/>
+    <path d="M260 716 q 20 -8 40 0 q 20 8 40 0"/>
+    <path d="M400 756 q 18 -7 36 0"/>
+  </g>
+  <!-- 石阶渡口 -->
+  <g fill="#c9bd9e">
+    <rect x="236" y="600" width="52" height="10"/><rect x="244" y="612" width="40" height="10"/><rect x="252" y="624" width="28" height="10"/>
+  </g>
+  <!-- ================= 石板路网 ================= -->
+  <g fill="#d3c49e">
+    <!-- 主街：竖 -->
+    <rect x="540" y="180" width="52" height="480"/>
+    <!-- 横路：上 -->
+    <rect x="200" y="250" width="700" height="46"/>
+    <!-- 横路：中 -->
+    <rect x="150" y="450" width="700" height="46"/>
+  </g>
+  <g fill="#c2b28c">
+    <!-- 石板缝 -->
+    <rect x="540" y="240" width="52" height="4"/><rect x="540" y="320" width="52" height="4"/><rect x="540" y="400" width="52" height="4"/><rect x="540" y="480" width="52" height="4"/><rect x="540" y="560" width="52" height="4"/>
+    <rect x="330" y="250" width="4" height="46"/><rect x="430" y="250" width="4" height="46"/><rect x="650" y="250" width="4" height="46"/><rect x="760" y="250" width="4" height="46"/>
+    <rect x="300" y="450" width="4" height="46"/><rect x="420" y="450" width="4" height="46"/><rect x="560" y="450" width="4" height="46"/><rect x="690" y="450" width="4" height="46"/><rect x="800" y="450" width="4" height="46"/>
+  </g>
+  <!-- 路缘草 -->
+  <g fill="#6d9759">
+    <rect x="534" y="200" width="4" height="12"/><rect x="594" y="280" width="4" height="12"/><rect x="534" y="360" width="4" height="12"/>
+    <rect x="594" y="470" width="4" height="12"/><rect x="534" y="580" width="4" height="12"/>
+  </g>
+  <!-- ================= 祠堂（上中） ================= -->
+  <g>
+    <ellipse cx="566" cy="182" rx="120" ry="14" fill="#3d5535" opacity="0.35"/>
+    <rect x="476" y="90" width="180" height="80" fill="#a34a38"/>
+    <path d="M456 92 L 676 92 L 646 44 L 486 44 Z" fill="#6b4a3a"/>
+    <path d="M456 92 L 676 92 L 670 82 L 462 82 Z" fill="#57402f"/>
+    <rect x="466" y="52" width="200" height="10" fill="#8a5a44"/>
+    <!-- 红柱 -->
+    <rect x="492" y="102" width="14" height="68" fill="#c05540"/>
+    <rect x="626" y="102" width="14" height="68" fill="#c05540"/>
+    <rect x="524" y="102" width="12" height="68" fill="#c05540"/>
+    <rect x="596" y="102" width="12" height="68" fill="#c05540"/>
+    <!-- 大门 -->
+    <rect x="548" y="112" width="40" height="58" fill="#4a2c22"/>
+    <circle cx="580" cy="140" r="4" fill="#e6cf9a"/>
+    <!-- 匾额 -->
+    <rect x="530" y="60" width="72" height="24" rx="3" fill="#2b2320"/>
+    <text x="566" y="78" text-anchor="middle" font-size="15" fill="#e6cf9a">陈氏祠堂</text>
+  </g>
+  <!-- ================= 图书室（右上） ================= -->
+  <g>
+    <ellipse cx="952" cy="192" rx="100" ry="12" fill="#3d5535" opacity="0.35"/>
+    <rect x="880" y="120" width="150" height="66" fill="#8b98a4"/>
+    <path d="M870 122 L 1040 122 L 1022 88 L 888 88 Z" fill="#5d6a76"/>
+    <rect x="870" y="116" width="172" height="8" fill="#4a5560"/>
+    <rect x="898" y="136" width="24" height="24" fill="#3a3430"/>
+    <rect x="988" y="136" width="24" height="24" fill="#3a3430"/>
+    <rect x="944" y="140" width="24" height="46" fill="#4a3a30"/>
+    <rect x="902" y="140" width="16" height="16" fill="#f5d98a"/>
+    <rect x="992" y="140" width="16" height="16" fill="#f5d98a"/>
+    <rect x="922" y="96" width="60" height="20" rx="3" fill="#2b2320"/>
+    <text x="952" y="111" text-anchor="middle" font-size="13" fill="#dfe6ea">镇图书室</text>
+  </g>
+  <!-- ================= 民宿一盏灯（左上） ================= -->
+  <g>
+    <ellipse cx="196" cy="182" rx="95" ry="12" fill="#3d5535" opacity="0.35"/>
+    <rect x="130" y="110" width="140" height="66" fill="#7a6a94"/>
+    <path d="M120 112 L 280 112 L 262 76 L 138 76 Z" fill="#544870"/>
+    <rect x="120" y="106" width="162" height="8" fill="#453a60"/>
+    <rect x="146" y="128" width="22" height="22" fill="#3a3444"/>
+    <rect x="234" y="128" width="22" height="22" fill="#3a3444"/>
+    <rect x="186" y="130" width="28" height="46" fill="#43395a"/>
+    <rect x="150" y="132" width="14" height="14" fill="#f5d98a"/>
+    <rect x="238" y="132" width="14" height="14" fill="#f5d98a"/>
+    <!-- 灯笼 -->
+    <line x1="132" y1="112" x2="132" y2="94" stroke="#3a3444" stroke-width="3"/>
+    <ellipse cx="132" cy="88" rx="9" ry="7" fill="#e0524d"/>
+    <rect x="196" y="80" width="58" height="20" rx="3" fill="#2b2320"/>
+    <text x="225" y="95" text-anchor="middle" font-size="13" fill="#e6cf9a">一盏灯</text>
+  </g>
+  <!-- ================= 酿坊（左中，最大） ================= -->
+  <g>
+    <ellipse cx="238" cy="408" rx="140" ry="15" fill="#3d5535" opacity="0.38"/>
+    <rect x="120" y="300" width="230" height="102" fill="#8a6a48"/>
+    <path d="M104 302 L 366 302 L 332 246 L 138 246 Z" fill="#6d5238"/>
+    <rect x="104" y="294" width="262" height="10" fill="#57402f"/>
+    <!-- 烟囱 -->
+    <rect x="320" y="236" width="20" height="34" fill="#7a5a3a"/>
+    <rect x="316" y="230" width="28" height="8" fill="#57402f"/>
+    <!-- 门+窗（暖光） -->
+    <rect x="222" y="330" width="34" height="72" fill="#3f3025"/>
+    <rect x="148" y="322" width="30" height="26" fill="#f5c878"/>
+    <rect x="288" y="322" width="30" height="26" fill="#f5c878"/>
+    <rect x="152" y="326" width="22" height="18" fill="#fde3a0"/>
+    <rect x="292" y="326" width="22" height="18" fill="#fde3a0"/>
+    <!-- 酒坛阵 -->
+    <g>
+      <ellipse cx="130" cy="424" rx="15" ry="11" fill="#a3805a"/><rect x="118" y="404" width="24" height="18" rx="6" fill="#b58a62"/><rect x="121" y="400" width="18" height="7" rx="3" fill="#8a6a48"/>
+      <ellipse cx="166" cy="430" rx="15" ry="11" fill="#a3805a"/><rect x="154" y="410" width="24" height="18" rx="6" fill="#b58a62"/><rect x="157" y="406" width="18" height="7" rx="3" fill="#8a6a48"/>
+      <ellipse cx="204" cy="424" rx="15" ry="11" fill="#a3805a"/><rect x="192" y="404" width="24" height="18" rx="6" fill="#b58a62"/><rect x="195" y="400" width="18" height="7" rx="3" fill="#8a6a48"/>
+    </g>
+    <rect x="184" y="262" width="104" height="24" rx="3" fill="#2b2320"/>
+    <text x="236" y="280" text-anchor="middle" font-size="15" fill="#e6cf9a">陈家老酒坊</text>
+  </g>
+  <!-- ================= 三两居（中右） ================= -->
+  <g>
+    <ellipse cx="778" cy="392" rx="115" ry="13" fill="#3d5535" opacity="0.35"/>
+    <rect x="694" y="316" width="180" height="70" fill="#9a7a52"/>
+    <path d="M684 318 L 884 318 L 862 278 L 706 278 Z" fill="#7a5c3c"/>
+    <rect x="684" y="310" width="202" height="10" fill="#634a30"/>
+    <rect x="712" y="336" width="26" height="24" fill="#f5c878"/>
+    <rect x="826" y="336" width="26" height="24" fill="#f5c878"/>
+    <rect x="758" y="338" width="40" height="48" fill="#3f3025"/>
+    <!-- 酒旗 -->
+    <line x1="880" y1="386" x2="880" y2="320" stroke="#5a4a34" stroke-width="5"/>
+    <rect x="880" y="320" width="34" height="24" fill="#b5402f"/>
+    <text x="897" y="338" text-anchor="middle" font-size="15" fill="#f4ead8">酒</text>
+    <rect x="742" y="286" width="72" height="22" rx="3" fill="#2b2320"/>
+    <text x="778" y="302" text-anchor="middle" font-size="14" fill="#e6cf9a">三两居</text>
+  </g>
+  <!-- ================= 镇政府公告栏（右中下） ================= -->
+  <g>
+    <ellipse cx="1032" cy="492" rx="70" ry="10" fill="#3d5535" opacity="0.35"/>
+    <rect x="984" y="420" width="100" height="60" fill="#c9bd9e"/>
+    <rect x="976" y="410" width="116" height="12" fill="#a89a78"/>
+    <rect x="994" y="432" width="80" height="38" fill="#f4ead8"/>
+    <rect x="1000" y="438" width="42" height="6" fill="#8a3b2c"/>
+    <rect x="1000" y="450" width="64" height="4" fill="#8a7a6a"/>
+    <rect x="1000" y="458" width="52" height="4" fill="#8a7a6a"/>
+    <line x1="992" y1="480" x2="992" y2="502" stroke="#7a6a5a" stroke-width="6"/>
+    <line x1="1076" y1="480" x2="1076" y2="502" stroke="#7a6a5a" stroke-width="6"/>
+  </g>
+  <!-- ================= 老街茶水摊（中央路口） ================= -->
+  <g>
+    <!-- 遮阳伞 -->
+    <line x1="470" y1="440" x2="470" y2="392" stroke="#5a4a34" stroke-width="5"/>
+    <path d="M418 396 L 522 396 L 470 360 Z" fill="#c05540"/>
+    <path d="M418 396 L 522 396 L 512 388 L 428 388 Z" fill="#a34430"/>
+    <!-- 摊桌 -->
+    <ellipse cx="470" cy="446" rx="34" ry="10" fill="#8a6a48"/>
+    <rect x="466" y="446" width="8" height="18" fill="#6d5238"/>
+    <ellipse cx="458" cy="440" rx="7" ry="4" fill="#e8dcc2"/>
+    <ellipse cx="482" cy="440" rx="7" ry="4" fill="#e8dcc2"/>
+  </g>
+  <!-- ================= 直播点（三脚架+环形灯） ================= -->
+  <g>
+    <line x1="640" y1="470" x2="628" y2="500" stroke="#3a3444" stroke-width="4"/>
+    <line x1="640" y1="470" x2="652" y2="500" stroke="#3a3444" stroke-width="4"/>
+    <line x1="640" y1="470" x2="640" y2="498" stroke="#3a3444" stroke-width="4"/>
+    <circle cx="640" cy="452" r="17" fill="none" stroke="#f5d98a" stroke-width="5"/>
+    <circle cx="640" cy="452" r="17" fill="none" stroke="#fdf0c0" stroke-width="2"/>
+    <circle cx="640" cy="452" r="5" fill="#3a3444"/>
+    <rect x="612" y="500" width="56" height="12" rx="4" fill="#4a4454"/>
+  </g>
+  <!-- ================= 树 ================= -->
+  <g>
+    <g><rect x="392" y="196" width="10" height="22" fill="#6a4e34"/><circle cx="397" cy="182" r="24" fill="#4e7a4a"/><circle cx="386" cy="190" r="14" fill="#58855a"/><circle cx="410" cy="190" r="13" fill="#456f42"/></g>
+    <g><rect x="700" y="180" width="10" height="24" fill="#6a4e34"/><circle cx="705" cy="164" r="26" fill="#4e7a4a"/><circle cx="692" cy="174" r="15" fill="#58855a"/><circle cx="720" cy="172" r="14" fill="#456f42"/></g>
+    <g><rect x="1108" y="300" width="10" height="24" fill="#6a4e34"/><circle cx="1113" cy="284" r="25" fill="#4e7a4a"/><circle cx="1100" cy="294" r="14" fill="#58855a"/><circle cx="1127" cy="292" r="13" fill="#456f42"/></g>
+    <g><rect x="360" y="560" width="10" height="24" fill="#6a4e34"/><circle cx="365" cy="544" r="25" fill="#4e7a4a"/><circle cx="352" cy="554" r="14" fill="#58855a"/><circle cx="379" cy="552" r="13" fill="#456f42"/></g>
+    <g><rect x="880" y="600" width="10" height="24" fill="#6a4e34"/><circle cx="885" cy="584" r="25" fill="#4e7a4a"/><circle cx="872" cy="594" r="14" fill="#58855a"/><circle cx="899" cy="592" r="13" fill="#456f42"/></g>
+    <!-- 河边柳树 -->
+    <g><rect x="150" y="580" width="12" height="30" fill="#5a4430"/><circle cx="156" cy="560" r="30" fill="#4e7a4a"/><circle cx="140" cy="574" r="16" fill="#58855a"/><circle cx="174" cy="572" r="15" fill="#456f42"/><path d="M132 578 q -6 16 2 26 M180 576 q 6 16 -2 26" stroke="#58855a" stroke-width="4" fill="none"/></g>
+  </g>
+  <!-- 田块（右下） -->
+  <g>
+    <rect x="940" y="600" width="180" height="90" fill="#8f7a4e"/>
+    <g stroke="#7c6940" stroke-width="3"><line x1="940" y1="625" x2="1120" y2="625"/><line x1="940" y1="650" x2="1120" y2="650"/><line x1="940" y1="675" x2="1120" y2="675"/></g>
+    <g fill="#a8c86a"><rect x="950" y="606" width="8" height="8"/><rect x="990" y="630" width="8" height="8"/><rect x="1040" y="606" width="8" height="8"/><rect x="1080" y="654" width="8" height="8"/><rect x="970" y="680" width="8" height="8"/><rect x="1060" y="680" width="8" height="8"/></g>
+  </g>
+  <!-- 边缘暗角 -->
+  <rect width="1200" height="800" fill="#1a2a18" opacity="0.06"/>
+</svg>

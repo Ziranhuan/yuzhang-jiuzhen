@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 520">
+  <defs>
+    <linearGradient id="clay" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a5c3e"/><stop offset="0.5" stop-color="#a3805a"/><stop offset="1" stop-color="#6a4e34"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- 瓶身：粗陶小坛 -->
+  <path d="M150 118 C 96 132 70 190 70 280 C 70 400 96 470 150 470 C 204 470 230 400 230 280 C 230 190 204 132 150 118 Z" fill="url(#clay)"/>
+  <!-- 瓶肩纹 -->
+  <path d="M92 190 C 120 176 180 176 208 190" stroke="#5a422c" stroke-width="5" fill="none" opacity="0.6"/>
+  <path d="M84 226 C 118 210 182 210 216 226" stroke="#5a422c" stroke-width="4" fill="none" opacity="0.45"/>
+  <!-- 瓶口与封蜡 -->
+  <rect x="128" y="78" width="44" height="42" rx="8" fill="#8a6a48"/>
+  <path d="M124 88 C 124 70 176 70 176 88 L 176 104 C 176 116 124 116 124 104 Z" fill="#b5402f"/>
+  <path d="M124 92 q 26 10 52 0" stroke="#8a2f22" stroke-width="4" fill="none"/>
+  <line x1="150" y1="52" x2="150" y2="76" stroke="#c9a15c" stroke-width="4"/>
+  <circle cx="150" cy="46" r="7" fill="#e6cf9a"/>
+  <!-- 棉纸标签 -->
+  <path d="M96 268 C 120 258 180 258 204 268 L 198 388 C 176 398 124 398 102 388 Z" fill="#f2e8d0"/>
+  <path d="M96 268 C 120 258 180 258 204 268 L 202 292 C 178 282 122 282 98 292 Z" fill="#e4d5b2"/>
+  <text x="150" y="308" text-anchor="middle" font-family="serif" font-size="30" font-weight="700" fill="#8a3b2c">米酒酿造师</text>
+  <text x="150" y="336" text-anchor="middle" font-family="serif" font-size="17" fill="#5a4a34">第 七 代</text>
+  <line x1="116" y1="348" x2="184" y2="348" stroke="#b5813a" stroke-width="2"/>
+  <text x="150" y="372" text-anchor="middle" font-family="serif" font-size="14" fill="#7a6a4e">100ml · 谷雨封坛</text>
+  <!-- 手写瓶号 -->
+  <circle cx="150" cy="416" r="20" fill="none" stroke="#e6cf9a" stroke-width="2.5" opacity="0.9"/>
+  <text x="150" y="423" text-anchor="middle" font-family="serif" font-size="16" fill="#e6cf9a">091</text>
+  <!-- 侧高光 -->
+  <path d="M96 200 C 88 250 88 340 100 400" stroke="url(#shine)" stroke-width="14" fill="none" stroke-linecap="round"/>
+</svg>

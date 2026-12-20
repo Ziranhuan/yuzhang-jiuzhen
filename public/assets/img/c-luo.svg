@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d3a44a"/><stop offset="1" stop-color="#a3742c"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" fill="url(#bg)"/>
+  <ellipse cx="150" cy="382" rx="95" ry="16" fill="#000" opacity="0.22"/>
+  <circle cx="150" cy="215" r="105" fill="#fff" opacity="0.08"/>
+  <!-- 身体：褐褂子+围裙 -->
+  <path d="M150 234 C 106 240 86 274 82 330 L 82 378 L 218 378 L 218 330 C 214 274 194 240 150 234 Z" fill="#7a5a34"/>
+  <path d="M116 244 L 184 244 L 192 356 L 108 356 Z" fill="#e8dcc2"/>
+  <rect x="108" y="300" width="84" height="12" rx="4" fill="#c9b890"/>
+  <!-- 左臂叉腰 -->
+  <path d="M94 258 C 72 272 68 296 84 310" stroke="#7a5a34" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <!-- 右臂抛抹布 -->
+  <path d="M206 258 C 232 244 244 224 242 202" stroke="#7a5a34" stroke-width="20" fill="none" stroke-linecap="round"/>
+  <path d="M230 186 q 18 -12 26 4 q -14 10 -26 -4 Z" fill="#e0524d"/>
+  <!-- 头 -->
+  <circle cx="150" cy="150" r="74" fill="#f0d0ab"/>
+  <circle cx="78" cy="158" r="12" fill="#f0d0ab"/>
+  <circle cx="222" cy="158" r="12" fill="#f0d0ab"/>
+  <!-- 瓜皮帽 -->
+  <path d="M84 122 C 92 84 208 84 216 122 C 196 108 104 108 84 122 Z" fill="#3f3025"/>
+  <circle cx="150" cy="92" r="10" fill="#b5402f"/>
+  <path d="M84 122 C 104 112 196 112 216 122 L 214 130 C 194 120 106 120 86 130 Z" fill="#b5813a"/>
+  <!-- 八字胡+眯眼笑 -->
+  <path d="M112 142 q 12 8 24 0" stroke="#2b2320" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M164 142 q 12 8 24 0" stroke="#2b2320" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M126 152 q -4 12 4 18" stroke="#4a3326" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M174 152 q 4 12 -4 18" stroke="#4a3326" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="101" cy="172" rx="12" ry="8" fill="#d98a6a" opacity="0.55"/>
+  <ellipse cx="199" cy="172" rx="12" ry="8" fill="#d98a6a" opacity="0.55"/>
+  <path d="M132 192 q 18 16 36 0" stroke="#7a3a28" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="120" cy="112" rx="20" ry="10" fill="#fff" opacity="0.25" transform="rotate(-16 120 112)"/>
+</svg>

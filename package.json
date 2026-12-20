@@ -1,0 +1,14 @@
+{
+  "name": "jiuzhen-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "豫章酒镇 · 南昌米酒与江西酒文化学习",
+  "scripts": {
+    "start": "node server.js",
+    "test:learning": "node smoke-learning.mjs",
+    "test:story": "node smoke-story.mjs",
+    "test:map": "node smoke-map.mjs",
+    "test:exploration": "node smoke-exploration.mjs"
+  }
+}

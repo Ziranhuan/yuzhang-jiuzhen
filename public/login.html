@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>登录 - 豫章酒镇</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(ellipse at 20% 50%, rgba(139, 26, 26, 0.15) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 30%, rgba(184, 134, 11, 0.08) 0%, transparent 50%),
+        linear-gradient(160deg, #0d0d14 0%, #1a0a10 35%, #1c1218 65%, #0f0f18 100%);
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, sans-serif;
+      padding: 20px;
+    }
+
+    /* 背景装饰纹理 */
+    body::before {
+      content: '';
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background-image:
+        radial-gradient(circle at 25% 75%, rgba(196, 30, 58, 0.04) 0%, transparent 40%),
+        radial-gradient(circle at 75% 25%, rgba(212, 175, 55, 0.03) 0%, transparent 35%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .login-container {
+      position: relative;
+      z-index: 1;
+      background: linear-gradient(145deg, rgba(28, 16, 22, 0.92), rgba(18, 10, 14, 0.96));
+      border: 1px solid rgba(212, 175, 55, 0.15);
+      border-radius: 24px;
+      padding: 40px 44px 48px;
+      width: 100%;
+      max-width: 380px;
+      box-shadow:
+        0 32px 80px rgba(0, 0, 0, 0.5),
+        0 0 0 1px rgba(212, 175, 55, 0.06) inset,
+        0 1px 0 rgba(255, 255, 255, 0.04) inset;
+      backdrop-filter: blur(12px);
+    }
+
+    /* Logo 区域 */
+    .login-header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .login-logo {
+      height: 72px;
+      margin-bottom: 12px;
+      object-fit: contain;
+      filter:
+        drop-shadow(0 0 20px rgba(212, 175, 55, 0.25))
+        drop-shadow(0 4px 16px rgba(196, 30, 58, 0.35));
+    }
+
+    .login-brand {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: 6px;
+      color: #edcf8a;
+      font-family: "Noto Serif SC", "Songti SC", SimSun, serif;
+      margin-bottom: 10px;
+      text-shadow: none;
+    }
+
+    .login-subtitle {
+      font-size: 13px;
+      color: rgba(212, 175, 55, 0.7);
+      letter-spacing: 2px;
+      font-weight: 300;
+    }
+
+    /* 分隔线 */
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .divider::before,
+    .divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
+    }
+    .divider span {
+      color: rgba(212, 175, 55, 0.25);
+      font-size: 11px;
+      letter-spacing: 3px;
+    }
+
+    /* 表单 */
+    .form-group {
+      margin-bottom: 22px;
+    }
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(245, 230, 163, 0.7);
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+    .form-group input {
+      width: 100%;
+      padding: 13px 16px;
+      border: 1.5px solid rgba(212, 175, 55, 0.18);
+      border-radius: 12px;
+      font-size: 15px;
+      color: #f5e6c8;
+      background: rgba(0, 0, 0, 0.25);
+      transition: all 0.3s ease;
+      outline: none;
+      font-family: inherit;
+    }
+    .form-group input:focus {
+      border-color: #d4af37;
+      box-shadow:
+        0 0 0 3px rgba(212, 175, 55, 0.12),
+        0 0 20px rgba(212, 175, 55, 0.08);
+      background: rgba(0, 0, 0, 0.35);
+    }
+    .form-group input::placeholder {
+      color: rgba(212, 175, 55, 0.3);
+    }
+
+    .error-msg {
+      color: #e85a71;
+      font-size: 13px;
+      margin-top: 8px;
+      min-height: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    /* 登录按钮 */
+    .login-btn {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, #a01a2e 0%, #c41e3a 50%, #8b141f 100%);
+      color: #fff;
+      border: 1px solid rgba(212, 175, 55, 0.2);
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 6px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 20px rgba(196, 30, 58, 0.3);
+      font-family: inherit;
+    }
+    .login-btn:hover {
+      background: linear-gradient(135deg, #b81e33 0%, #d42a47 50%, #9e1929 100%);
+      box-shadow: 0 6px 28px rgba(196, 30, 58, 0.45);
+      transform: translateY(-1px);
+    }
+    .login-btn:active {
+      transform: translateY(0) scale(0.98);
+      box-shadow: 0 2px 12px rgba(196, 30, 58, 0.3);
+    }
+    .login-btn:disabled {
+      background: linear-gradient(135deg, #4a3a3e, #3a2a2e);
+      color: rgba(255, 255, 255, 0.35);
+      border-color: transparent;
+      box-shadow: none;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    /* 底部提示 */
+    .login-hint {
+      text-align: center;
+      margin-top: 24px;
+      font-size: 12px;
+      color: rgba(212, 175, 55, 0.3);
+      letter-spacing: 0.5px;
+    }
+
+    /* ========== 响应式 ========== */
+    @media (max-width: 480px) {
+      body { padding: 16px; align-items: flex-start; padding-top: 10vh; }
+      .login-container {
+        padding: 36px 28px;
+        border-radius: 20px;
+      }
+      .login-logo { height: 60px; margin-bottom: 10px; }
+      .login-subtitle { font-size: 12px; color: rgba(212, 175, 55, 0.65); }
+      .form-group input { padding: 12px 14px; font-size: 14px; }
+      .login-btn { padding: 13px; font-size: 15px; letter-spacing: 4px; }
+    }
+
+    @media (max-width: 360px) {
+      .login-container { padding: 28px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-header">
+      <h1 class="login-brand">豫章酒镇</h1>
+      <div class="login-subtitle">AI 居民自主生活的南昌米酒小镇</div>
+    </div>
+
+    <div class="divider"><span>登 录</span></div>
+
+    <form id="loginForm" onsubmit="handleLogin(event)">
+      <div class="form-group">
+        <label for="username">用户名</label>
+        <input type="text" id="username" name="username" placeholder="请输入用户名" required autocomplete="username" />
+      </div>
+      <div class="form-group">
+        <label for="password">密码</label>
+        <input type="password" id="password" name="password" placeholder="请输入密码" required autocomplete="current-password" />
+      </div>
+      <div class="error-msg" id="errorMsg"></div>
+      <button type="submit" class="login-btn" id="submitBtn">登 录</button>
+    </form>
+
+    <div class="login-hint">Demo 演示账号：admin / 123456</div>
+  </div>
+
+  <script>
+    async function handleLogin(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      const errorMsg = document.getElementById('errorMsg');
+      const username = document.getElementById('username').value.trim();
+      const password = document.getElementById('password').value;
+
+      if (!username || !password) {
+        errorMsg.textContent = '请输入用户名和密码';
+        return;
+      }
+
+      btn.disabled = true;
+      btn.textContent = '登录中...';
+      errorMsg.textContent = '';
+
+      try {
+        const res = await fetch('/api/login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ username, password })
+        });
+        const data = await res.json();
+
+        if (res.ok && data.ok) {
+          // 存储用户角色信息到 localStorage（供主页面使用）
+          if (data.user) {
+            localStorage.setItem('jiuzhen_user', JSON.stringify(data.user));
+          }
+          window.location.href = '/';
+        } else {
+          errorMsg.textContent = data.error || '登录失败，请重试';
+        }
+      } catch (err) {
+        errorMsg.textContent = '网络错误，请检查连接';
+      } finally {
+        btn.disabled = false;
+        btn.textContent = '登 录';
+      }
+    }
+
+    document.getElementById('password').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') handleLogin(e);
+    });
+  </script>
+</body>
+</html>

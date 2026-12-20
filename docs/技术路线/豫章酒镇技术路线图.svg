@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1040" viewBox="0 0 1800 1040">
+<rect width="1800" height="1040" fill="white"/>
+<text x="40" y="65.84" font-family="Microsoft YaHei, sans-serif" font-size="44" font-weight="700" fill="#172F35">豫章酒镇核心技术路线</text>
+<text x="40" y="114.22" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#586B70">浏览器交互层   原生 HTML / CSS / JavaScript · Hash 路由</text>
+<rect x="40" y="150" width="520" height="160" rx="16" fill="#EEF7F3" stroke="#D7E0DE" stroke-width="2"/>
+<text x="66" y="203.24" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#1E766A">米酒学堂</text>
+<text x="66" y="252.07999999999998" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#172F35">专题阅读 → 工艺动画 → 排序与问答</text>
+<text x="66" y="294.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#586B70">登录后可直接学习</text>
+<rect x="640" y="150" width="520" height="160" rx="16" fill="#FCF6EA" stroke="#D7E0DE" stroke-width="2"/>
+<text x="666" y="203.24" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#996B24">小镇体验</text>
+<text x="666" y="252.07999999999998" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#172F35">居民创建 → 剧情命签 → 日记镇报</text>
+<text x="666" y="294.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#586B70">角色投票与每日知识</text>
+<rect x="1240" y="150" width="520" height="160" rx="16" fill="#EFF4FA" stroke="#D7E0DE" stroke-width="2"/>
+<text x="1266" y="203.24" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="700" fill="#315F8C">形象设计</text>
+<text x="1266" y="252.07999999999998" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#172F35">2D 组件工坊 + 3D 模型导入</text>
+<text x="1266" y="294.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#586B70">像素潮玩风格 · 复用本地美术素材</text>
+<polyline points="640,250 560,250" fill="none" stroke="#1E766A" stroke-width="3"/>
+<polygon points="560.0,250.0 570.5,244.2 570.5,255.8" fill="#1E766A"/>
+<text x="573" y="236.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#1E766A">镇报</text>
+<polyline points="1240,250 1160,250" fill="none" stroke="#315F8C" stroke-width="3"/>
+<polygon points="1160.0,250.0 1170.5,244.2 1170.5,255.8" fill="#315F8C"/>
+<text x="1173" y="236.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#315F8C">头像</text>
+<polyline points="300,310 300,380" fill="none" stroke="#1E766A" stroke-width="3"/>
+<polygon points="300.0,380.0 294.2,369.5 305.8,369.5" fill="#1E766A"/>
+<polyline points="900,310 900,380" fill="none" stroke="#996B24" stroke-width="3"/>
+<polygon points="900.0,380.0 894.2,369.5 905.8,369.5" fill="#996B24"/>
+<text x="925" y="355.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#586B70">HTTP / JSON</text>
+<polyline points="1500,310 1500,380" fill="none" stroke="#315F8C" stroke-width="3"/>
+<polygon points="1500.0,380.0 1494.2,369.5 1505.8,369.5" fill="#315F8C"/>
+<polyline points="1450,310 1450,343 1210,343 1210,700 1240,700" fill="none" stroke="#315F8C" stroke-width="3"/>
+<polygon points="1240.0,700.0 1229.5,705.8 1229.5,694.2" fill="#315F8C"/>
+<rect x="40" y="380" width="520" height="235" rx="16" fill="#EEF7F3" stroke="#D7E0DE" stroke-width="2"/>
+<text x="66" y="432.52" font-family="Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#1E766A">本地知识与学习规则</text>
+<text x="66" y="481.08" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#172F35">5 个专题 · 8 道工序 · 12 道题</text>
+<text x="66" y="524.08" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#172F35">顺序校验 · 判题 · 错题重练</text>
+<text x="66" y="569.22" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#172F35">SVG / CSS 动画与交互反馈</text>
+<text x="66" y="606.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#586B70">knowledge.js / learning-core.js</text>
+<polyline points="560,500 600,500 600,675 640,675" fill="none" stroke="#1E766A" stroke-width="3"/>
+<polygon points="640.0,675.0 629.5,680.8 629.5,669.2" fill="#1E766A"/>
+<text x="568" y="574.78" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#1E766A">每日</text>
+<text x="568" y="604.78" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#1E766A">知识</text>
+<rect x="640" y="380" width="520" height="115" rx="16" fill="#F4F6F6" stroke="#D7E0DE" stroke-width="2"/>
+<text x="666" y="433.52" font-family="Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#172F35">Node.js 服务层</text>
+<text x="666" y="479.22" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#172F35">server.js：会话 · 接口 · 静态资源</text>
+<polyline points="790,495 790,570" fill="none" stroke="#996B24" stroke-width="3"/>
+<polygon points="790.0,570.0 784.2,559.5 795.8,559.5" fill="#996B24"/>
+<polyline points="1065,495 1065,570" fill="none" stroke="#996B24" stroke-width="3" stroke-dasharray="11 9"/>
+<polygon points="1065.0,570.0 1059.2,559.5 1070.8,559.5" fill="#996B24"/>
+<text x="965" y="539.78" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400" fill="#996B24">按需调用</text>
+<rect x="640" y="570" width="300" height="200" rx="16" fill="#FCF6EA" stroke="#D7E0DE" stroke-width="2"/>
+<text x="664" y="620.66" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#996B24">本地剧情引擎</text>
+<text x="664" y="664.5" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" fill="#172F35">剧本 + 标签 + seed</text>
+<text x="664" y="708.5" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" fill="#172F35">命签 · 心事 · 关系</text>
+<text x="664" y="752.5" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" fill="#172F35">夜间结算与日记</text>
+<rect x="970" y="570" width="190" height="200" rx="16" fill="#FFFFFF" stroke="#BEA16F" stroke-width="2"/>
+<text x="992" y="618.94" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700" fill="#996B24">可选 LLM</text>
+<text x="992" y="673.36" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#172F35">人物生平</text>
+<text x="992" y="719.36" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#172F35">访谈追问</text>
+<rect x="1240" y="380" width="520" height="205" rx="16" fill="#EFF4FA" stroke="#D7E0DE" stroke-width="2"/>
+<text x="1266" y="431.52" font-family="Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#315F8C">2D 形象组合与保存</text>
+<text x="1266" y="478.08" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#172F35">身体 / 发型 / 头饰 / 衣服</text>
+<text x="1266" y="519.36" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400" fill="#172F35">成品组合图优先，Canvas 按层绘制</text>
+<text x="1266" y="564.08" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#172F35">生成 PNG → 居民头像与角色卡</text>
+<rect x="1240" y="625" width="520" height="170" rx="16" fill="#EFF4FA" stroke="#D7E0DE" stroke-width="2"/>
+<text x="1266" y="676.52" font-family="Microsoft YaHei, sans-serif" font-size="32" font-weight="700" fill="#315F8C">3D 预览与候选记录</text>
+<text x="1266" y="722.22" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#172F35">本地文件 → Three.js → 旋转缩放</text>
+<text x="1266" y="770.08" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="400" fill="#172F35">模型统计 → 保存候选元数据</text>
+<polyline points="1760,485 1782,485 1782,913 1760,913" fill="none" stroke="#315F8C" stroke-width="3"/>
+<polygon points="1760.0,913.0 1770.5,907.2 1770.5,918.8" fill="#315F8C"/>
+<polyline points="1760,711 1782,711" fill="none" stroke="#315F8C" stroke-width="3"/>
+<polyline points="300,615 300,850" fill="none" stroke="#1E766A" stroke-width="3"/>
+<polygon points="300.0,850.0 294.2,839.5 305.8,839.5" fill="#1E766A"/>
+<text x="320" y="745.5" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" fill="#586B70">学习进度读写</text>
+<polyline points="790,770 790,850" fill="none" stroke="#996B24" stroke-width="3"/>
+<polygon points="790.0,850.0 784.2,839.5 795.8,839.5" fill="#996B24"/>
+<rect x="40" y="850" width="520" height="140" rx="16" fill="#EEF7F3" stroke="#D7E0DE" stroke-width="2"/>
+<text x="66" y="901.66" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#1E766A">浏览器学习记录</text>
+<text x="66" y="944.22" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400" fill="#172F35">localStorage：按账号区分</text>
+<text x="66" y="981.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#586B70">阅读 / 工序 / 成绩 / 错题</text>
+<rect x="640" y="850" width="520" height="140" rx="16" fill="#FCF6EA" stroke="#D7E0DE" stroke-width="2"/>
+<text x="666" y="901.66" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#996B24">服务端剧情与投票存档</text>
+<text x="666" y="942.5" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" fill="#172F35">store/nanchang/*.json：剧情状态</text>
+<text x="666" y="981.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#586B70">vote_store.json：票数与投票记录</text>
+<rect x="1240" y="850" width="520" height="140" rx="16" fill="#EFF4FA" stroke="#D7E0DE" stroke-width="2"/>
+<text x="1266" y="901.66" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700" fill="#315F8C">浏览器形象记录</text>
+<text x="1266" y="942.5" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400" fill="#172F35">sessionStorage：形象参数与 PNG</text>
+<text x="1266" y="981.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#586B70">3D 候选保存名称、格式、顶点与面数</text>
+<text x="40" y="1032.64" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400" fill="#586B70">实线表示主要调用或数据流，虚线表示可选模型调用。形象设计在浏览器内完成，2D 成果用于角色展示。</text>
+</svg>

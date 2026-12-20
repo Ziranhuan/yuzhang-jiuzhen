@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 460">
+  <!-- 酒镇全景横幅：黄昏，酿坊+酒旗老街+河 -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c3e46"/><stop offset="0.55" stop-color="#7a5a4a"/><stop offset="1" stop-color="#c98a52"/>
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9a05e"/><stop offset="1" stop-color="#8a6a52"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="460" fill="url(#sky)"/>
+  <!-- 远山 -->
+  <path d="M0 260 L 140 180 L 280 250 L 430 170 L 580 260 L 720 200 L 880 270 L 1030 190 L 1200 260 L 1330 200 L 1440 250 L 1440 460 L 0 460 Z" fill="#4a3f42" opacity="0.75"/>
+  <!-- 太阳 -->
+  <circle cx="1050" cy="150" r="58" fill="#f0b070" opacity="0.9"/>
+  <!-- 中景建筑剪影带 -->
+  <g fill="#33282a">
+    <rect x="60" y="250" width="150" height="90"/>
+    <path d="M50 252 L 220 252 L 200 218 L 70 218 Z"/>
+    <rect x="280" y="270" width="110" height="70"/>
+    <path d="M272 272 L 398 272 L 384 240 L 286 240 Z"/>
+    <rect x="560" y="240" width="180" height="100"/>
+    <path d="M548 242 L 752 242 L 726 200 L 574 200 Z"/>
+    <rect x="880" y="260" width="130" height="80"/>
+    <path d="M872 262 L 1018 262 L 1000 228 L 890 228 Z"/>
+    <rect x="1150" y="246" width="170" height="94"/>
+    <path d="M1138 248 L 1332 248 L 1310 206 L 1160 206 Z"/>
+  </g>
+  <!-- 酿坊窗户暖光 -->
+  <g fill="#f5c878" opacity="0.9">
+    <rect x="90" y="280" width="22" height="26"/><rect x="150" y="280" width="22" height="26"/>
+    <rect x="610" y="274" width="26" height="30"/><rect x="670" y="274" width="26" height="30"/>
+    <rect x="1180" y="280" width="24" height="28"/><rect x="1250" y="280" width="24" height="28"/>
+  </g>
+  <!-- 酒旗 -->
+  <line x1="740" y1="340" x2="740" y2="230" stroke="#241d1a" stroke-width="6"/>
+  <rect x="740" y="230" width="52" height="34" fill="#b5402f"/>
+  <text x="766" y="255" text-anchor="middle" font-size="24" fill="#f4ead8" font-family="serif" font-weight="700">酒</text>
+  <!-- 河（前景） -->
+  <path d="M0 400 C 240 372 480 372 720 396 C 960 420 1200 416 1440 388 L 1440 460 L 0 460 Z" fill="url(#river)"/>
+  <path d="M120 414 C 300 402 480 404 660 416" stroke="#f0c890" stroke-width="4" fill="none" opacity="0.55"/>
+  <path d="M800 424 C 1000 414 1200 412 1380 420" stroke="#f0c890" stroke-width="3" fill="none" opacity="0.4"/>
+  <!-- 飞鸟 -->
+  <g stroke="#241d1a" stroke-width="3" fill="none" opacity="0.6">
+    <path d="M420 120 q 10 -10 20 0 q 10 -10 20 0"/>
+    <path d="M480 96 q 8 -8 16 0 q 8 -8 16 0"/>
+    <path d="M360 90 q 8 -8 16 0 q 8 -8 16 0"/>
+  </g>
+  <!-- 前景暗角 -->
+  <rect width="1440" height="460" fill="#1a1214" opacity="0.18"/>
+</svg>

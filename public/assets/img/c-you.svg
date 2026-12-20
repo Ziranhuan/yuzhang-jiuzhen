@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8a76b5"/><stop offset="1" stop-color="#5d4b8a"/>
+    </linearGradient>
+    <linearGradient id="sweater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b5b95"/><stop offset="1" stop-color="#544578"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" fill="url(#bg)"/>
+  <ellipse cx="150" cy="382" rx="95" ry="16" fill="#000" opacity="0.22"/>
+  <circle cx="150" cy="215" r="105" fill="#fff" opacity="0.08"/>
+  <!-- 短发微翘 -->
+  <path d="M210 118 C 236 128 240 160 226 178 C 232 152 224 132 202 124 Z" fill="#3a3130"/>
+  <!-- 身体：紫毛衣+相机 -->
+  <path d="M150 234 C 106 240 86 274 82 330 L 82 378 L 218 378 L 218 330 C 214 274 194 240 150 234 Z" fill="url(#sweater)"/>
+  <path d="M128 240 q 22 20 44 0 l 0 18 q -22 14 -44 0 Z" fill="#e8dcc2"/>
+  <!-- 挂绳 -->
+  <path d="M112 246 C 122 292 178 292 188 246" stroke="#3a3130" stroke-width="4" fill="none"/>
+  <!-- 胸前相机 -->
+  <rect x="122" y="286" width="56" height="40" rx="7" fill="#3a3130"/>
+  <circle cx="150" cy="306" r="13" fill="#7ec8e3" stroke="#241d1a" stroke-width="3"/>
+  <rect x="160" y="280" width="14" height="8" rx="3" fill="#241d1a"/>
+  <!-- 左臂托相机 -->
+  <path d="M96 260 C 80 274 76 296 86 314" stroke="#544578" stroke-width="19" fill="none" stroke-linecap="round"/>
+  <!-- 右臂挥手 -->
+  <path d="M204 260 C 230 246 240 222 236 198" stroke="#544578" stroke-width="19" fill="none" stroke-linecap="round"/>
+  <circle cx="236" cy="192" r="12" fill="#f6e3cd"/>
+  <!-- 头 -->
+  <circle cx="150" cy="150" r="74" fill="#f6e3cd"/>
+  <circle cx="78" cy="158" r="12" fill="#f6e3cd"/>
+  <circle cx="222" cy="158" r="12" fill="#f6e3cd"/>
+  <!-- 短发 -->
+  <path d="M78 142 C 78 94 222 94 222 142 C 210 118 182 106 150 106 C 118 106 90 118 78 142 Z" fill="#3a3130"/>
+  <path d="M196 108 C 212 116 220 130 222 144 C 214 126 204 116 190 112 Z" fill="#3a3130"/>
+  <!-- 弯月眼笑 -->
+  <path d="M110 160 q 12 -12 24 0" stroke="#2b2320" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M166 160 q 12 -12 24 0" stroke="#2b2320" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="101" cy="176" rx="12" ry="8" fill="#e89a8a" opacity="0.6"/>
+  <ellipse cx="199" cy="176" rx="12" ry="8" fill="#e89a8a" opacity="0.6"/>
+  <path d="M136 192 q 14 12 28 0" stroke="#8a4a3a" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="120" cy="114" rx="20" ry="10" fill="#fff" opacity="0.26" transform="rotate(-14 120 114)"/>
+</svg>

@@ -1,0 +1,280 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "豫章酒镇 · 周二，长案归谁？｜choiceStory.exploration v5",
+  "type": "object",
+  "required": [
+    "version",
+    "owner",
+    "phase",
+    "ap",
+    "place",
+    "actions",
+    "actionLog",
+    "inferences",
+    "inferenceDraft",
+    "learning",
+    "relations",
+    "support",
+    "hearing"
+  ],
+  "properties": {
+    "version": {"const":5},
+    "owner": {"type":"string","minLength":1},
+    "phase": {"enum":["morning","noon","dusk","briefing","hearing","done"]},
+    "ap": {"type":"integer","minimum":0,"maximum":3},
+    "place": {"enum":["jiaofang","library","sanliang"]},
+    "actions": {"type":"array","items":{"$ref":"#/$defs/actionId"},"uniqueItems":true,"maxItems":9},
+    "actionLog": {"type":"array","items":{"$ref":"#/$defs/entry"},"maxItems":9,"uniqueItems":true},
+    "inferences": {
+      "type": "array",
+      "items": {"enum":["space-terms","shared-hours","teaching-continuity","trial-plan"]},
+      "uniqueItems": true
+    },
+    "inferenceDraft": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "space",
+          "lessons",
+          "continuity",
+          "plan",
+          "checklist",
+          "shared",
+          "hours",
+          "host",
+          "visitors",
+          "cool-note",
+          "vat-log",
+          "watch-note",
+          "balance",
+          "receipt",
+          "private-floor",
+          "notice"
+        ]
+      },
+      "uniqueItems": true,
+      "maxItems": 2
+    },
+    "learning": {"$ref":"#/$defs/learning"},
+    "relations": {
+      "type": "object",
+      "required": ["luo"],
+      "properties": {
+        "luo": {
+          "type": "object",
+          "required": ["trust"],
+          "properties": {"trust":{"type":"integer","minimum":0,"maximum":3}},
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "support": {
+      "type": "object",
+      "required": ["groups"],
+      "properties": {
+        "groups": {
+          "type": "object",
+          "required": ["craft","merchant","public"],
+          "properties": {
+            "craft": {"type":"integer","minimum":-5,"maximum":5},
+            "merchant": {"type":"integer","minimum":-5,"maximum":5},
+            "public": {"type":"integer","minimum":-5,"maximum":5}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "hearing": {"$ref":"#/$defs/hearing"}
+  },
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {"properties":{"phase":{"enum":["morning","noon","dusk","briefing"]}}},
+      "then": {
+        "properties": {"hearing":{"properties":{"rounds":{"minItems":0,"maxItems":0},"proposal":{"const":null}}}}
+      }
+    },
+    {
+      "if": {"properties":{"phase":{"enum":["briefing","hearing","done"]}}},
+      "then": {"properties":{"ap":{"const":0}}}
+    },
+    {
+      "if": {"properties":{"phase":{"const":"hearing"}}},
+      "then": {
+        "properties": {
+          "hearing": {
+            "properties": {"rounds":{"minItems":0,"maxItems":2},"proposal":{"enum":[null,"keep","renew","trial"]}}
+          }
+        }
+      }
+    },
+    {
+      "if": {"properties":{"phase":{"const":"done"}}},
+      "then": {
+        "properties": {
+          "hearing": {
+            "properties": {"rounds":{"minItems":3,"maxItems":3},"proposal":{"enum":["keep","renew","trial"]}}
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "actionId": {
+      "enum": [
+        "bench",
+        "chen",
+        "bai",
+        "blueprint",
+        "gu",
+        "schedule",
+        "ledger",
+        "luo",
+        "su",
+        "trace-cool",
+        "watch-vat",
+        "ask-shift",
+        "settle-luo-ledger",
+        "redact",
+        "ask-luo-private-floor",
+        "read-notice"
+      ]
+    },
+    "entry": {
+      "type": "object",
+      "required": ["actionId","phase","cost"],
+      "properties": {
+        "actionId": {"$ref":"#/$defs/actionId"},
+        "phase": {"enum":["morning","noon","dusk"]},
+        "cost": {"enum":[1,2]}
+      },
+      "additionalProperties": false
+    },
+    "learning": {
+      "type": "object",
+      "required": ["version","read","seen","craftCompleted"],
+      "properties": {
+        "version": {"const":"nanchang-2026-11-v1"},
+        "read": {
+          "type": "array",
+          "items": {"enum":["nantai","dingfang","lidu","yangcun","site"]},
+          "uniqueItems": true
+        },
+        "seen": {
+          "type": "array",
+          "items": {"enum":["soak","steam","cool","starter","ferment","basket","observe","jar"]},
+          "uniqueItems": true
+        },
+        "craftCompleted": {"type":"boolean"}
+      },
+      "additionalProperties": false
+    },
+    "hearing": {
+      "type": "object",
+      "required": ["proposal","rounds"],
+      "properties": {
+        "proposal": {"enum":[null,"keep","renew","trial"]},
+        "rounds": {
+          "type": "array",
+          "maxItems": 3,
+          "prefixItems": [
+            {"properties":{"challengeId":{"const":"table"}}},
+            {"properties":{"challengeId":{"const":"shift"}}},
+            {"properties":{"challengeId":{"enum":["keep","renew","trial"]}}}
+          ],
+          "items": false,
+          "allOf": [{"items":{"$ref":"#/$defs/round"}}]
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {"properties":{"proposal":{"const":null}}},
+          "then": {"properties":{"rounds":{"maxItems":2}}},
+          "else": {"properties":{"rounds":{"minItems":2}}}
+        },
+        {
+          "if": {"properties":{"proposal":{"const":"keep"}}},
+          "then": {
+            "properties": {"rounds":{"prefixItems":[true,true,{"properties":{"challengeId":{"const":"keep"}}}]}}
+          }
+        },
+        {
+          "if": {"properties":{"proposal":{"const":"renew"}}},
+          "then": {
+            "properties": {"rounds":{"prefixItems":[true,true,{"properties":{"challengeId":{"const":"renew"}}}]}}
+          }
+        },
+        {
+          "if": {"properties":{"proposal":{"const":"trial"}}},
+          "then": {
+            "properties": {"rounds":{"prefixItems":[true,true,{"properties":{"challengeId":{"const":"trial"}}}]}}
+          }
+        }
+      ]
+    },
+    "round": {
+      "type": "object",
+      "required": ["challengeId","materialId","disclosure","result","supportDelta"],
+      "properties": {
+        "challengeId": {"enum":["table","shift","keep","renew","trial"]},
+        "materialId": {
+          "enum": [
+            "space",
+            "lessons",
+            "continuity",
+            "plan",
+            "checklist",
+            "shared",
+            "hours",
+            "host",
+            "visitors",
+            "cool-note",
+            "vat-log",
+            "watch-note",
+            "balance",
+            "receipt",
+            "private-floor",
+            "notice",
+            "space-terms",
+            "shared-hours",
+            "teaching-continuity",
+            "trial-plan",
+            "iron-cooling-space",
+            "iron-watch",
+            null
+          ]
+        },
+        "disclosure": {"enum":["anonymous","named",null]},
+        "result": {"enum":["break","hold","counter","pass"]},
+        "supportDelta": {
+          "type": "object",
+          "required": ["craft","merchant","public"],
+          "properties": {
+            "craft": {"type":"integer","minimum":-1,"maximum":3},
+            "merchant": {"type":"integer","minimum":-1,"maximum":3},
+            "public": {"type":"integer","minimum":-1,"maximum":3}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {"properties":{"materialId":{"const":"private-floor"}}},
+          "then": {"properties":{"challengeId":{"const":"shift"},"disclosure":{"enum":["anonymous","named"]}}},
+          "else": {"properties":{"disclosure":{"const":null}}}
+        },
+        {
+          "if": {"properties":{"materialId":{"const":null}}},
+          "then": {
+            "properties": {"result":{"const":"pass"},"supportDelta":{"const":{"craft":0,"merchant":0,"public":0}}}
+          },
+          "else": {"properties":{"result":{"enum":["break","hold","counter"]}}}
+        }
+      ]
+    }
+  }
+}

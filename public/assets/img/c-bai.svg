@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6da3b5"/><stop offset="1" stop-color="#3d6e83"/>
+    </linearGradient>
+    <linearGradient id="dress" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5d8ba0"/><stop offset="1" stop-color="#46708a"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="420" fill="url(#bg)"/>
+  <ellipse cx="150" cy="382" rx="95" ry="16" fill="#000" opacity="0.22"/>
+  <circle cx="150" cy="215" r="105" fill="#fff" opacity="0.09"/>
+  <!-- 双马尾 -->
+  <path d="M88 128 C 62 142 58 186 76 212 C 66 178 74 148 98 136 Z" fill="#5a4634"/>
+  <path d="M212 128 C 238 142 242 186 224 212 C 234 178 226 148 202 136 Z" fill="#5a4634"/>
+  <circle cx="72" cy="140" r="9" fill="#e0524d"/>
+  <circle cx="228" cy="140" r="9" fill="#e0524d"/>
+  <!-- 身体：背带裙+白衬衫 -->
+  <path d="M150 238 C 112 244 94 276 90 330 L 90 378 L 210 378 L 210 330 C 206 276 188 244 150 238 Z" fill="url(#dress)"/>
+  <path d="M118 246 L 126 292 L 174 292 L 182 246 L 166 244 L 150 262 L 134 244 Z" fill="#f6ead4"/>
+  <rect x="118" y="288" width="12" height="14" rx="3" fill="#e0524d"/>
+  <rect x="170" y="288" width="12" height="14" rx="3" fill="#e0524d"/>
+  <!-- 左臂抱书 -->
+  <path d="M100 262 C 84 278 80 300 88 320" stroke="#46708a" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <rect x="70" y="292" width="48" height="34" rx="4" fill="#f0e2c0" transform="rotate(-8 94 309)"/>
+  <!-- 右臂挠头 -->
+  <path d="M200 262 C 224 250 232 226 226 204" stroke="#46708a" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <circle cx="226" cy="200" r="10" fill="#fbe3c9"/>
+  <!-- 头 -->
+  <circle cx="150" cy="152" r="74" fill="#fbe3c9"/>
+  <circle cx="78" cy="160" r="12" fill="#fbe3c9"/>
+  <circle cx="222" cy="160" r="12" fill="#fbe3c9"/>
+  <!-- 齐刘海 -->
+  <path d="M80 140 C 84 96 216 96 220 140 L 206 148 C 196 118 104 118 94 148 Z" fill="#5a4634"/>
+  <!-- 圆眼（期待） -->
+  <circle cx="124" cy="162" r="11" fill="#2b2320"/>
+  <circle cx="176" cy="162" r="11" fill="#2b2320"/>
+  <circle cx="127" cy="158" r="4" fill="#fff"/>
+  <circle cx="179" cy="158" r="4" fill="#fff"/>
+  <circle cx="121" cy="166" r="2" fill="#fff" opacity="0.8"/>
+  <circle cx="173" cy="166" r="2" fill="#fff" opacity="0.8"/>
+  <ellipse cx="102" cy="182" rx="12" ry="8" fill="#f08a7a" opacity="0.6"/>
+  <ellipse cx="198" cy="182" rx="12" ry="8" fill="#f08a7a" opacity="0.6"/>
+  <!-- 抿嘴期待 -->
+  <path d="M138 196 q 12 8 24 0" stroke="#a85a48" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="120" cy="114" rx="20" ry="10" fill="#fff" opacity="0.28" transform="rotate(-14 120 114)"/>
+</svg>

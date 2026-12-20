@@ -1,0 +1,35 @@
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+*.log
+*.tmp
+.test-out.json
+tools-*.mjs
+debug-*.mjs
+test-*.mjs
+smoke-http-out.txt
+smoke-http-result.txt
+
+# 跨日存档（运行时用户数据，不入库；保留目录结构）
+store/u-*.json
+
+# 依赖（本 demo 零依赖，仅防御性忽略）
+node_modules/
+
+# 本地环境（含 API Key，绝不上传）
+.env
+.env.local
+
+# 冒烟测试输出与游客存档（运行时产物，不入库）
+smoke-result.txt
+store/guest.json
+
+# 南昌主题运行存档与本地审查截图
+store/nanchang/
+.impeccable/review/
+
+# 运行时投票数据
+vote_store.json

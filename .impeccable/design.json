@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T00:00:00+08:00",
+  "title": "Design System: 豫章酒镇",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Rice Paper", "canonical": "#f4ead8", "tonalRamp": ["#3a2d25", "#604b3c", "#876c56", "#ad9074", "#cbb294", "#e1ceb2", "#f0e3cc", "#f4ead8"] },
+      "paper-2": { "role": "neutral", "displayName": "Aged Paper", "canonical": "#efe2c8", "tonalRamp": ["#3a2d25", "#604b3c", "#876c56", "#ad9074", "#cbb294", "#decaab", "#eadbc0", "#efe2c8"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#2b2320", "tonalRamp": ["#2b2320", "#453934", "#5f4f49", "#796861", "#95817a", "#b2a09a", "#d0c3bd", "#eee9e6"] },
+      "ink-soft": { "role": "neutral", "displayName": "Soft Ink", "canonical": "#57493f", "tonalRamp": ["#302821", "#57493f", "#755f51", "#917969", "#ad9380", "#c4ad98", "#ddcbb7", "#f0e5d7"] },
+      "red": { "role": "primary", "displayName": "Rice-wine Red", "canonical": "#b5402f", "tonalRamp": ["#3a1410", "#5b1d16", "#7a291f", "#963329", "#b5402f", "#c86555", "#dc8a7d", "#efb6ac"] },
+      "red-deep": { "role": "primary", "displayName": "Deep Wine Red", "canonical": "#8a3b2c", "tonalRamp": ["#2b110c", "#451912", "#5e251b", "#733025", "#8a3b2c", "#a96152", "#c08478", "#dfb3aa"] },
+      "gold": { "role": "secondary", "displayName": "Lamp Gold", "canonical": "#c9a15c", "tonalRamp": ["#3c2a12", "#624617", "#87631f", "#aa812f", "#c9a15c", "#d9b979", "#e6ce9c", "#f2e6ca"] },
+      "gold-soft": { "role": "secondary", "displayName": "Soft Lamp Gold", "canonical": "#e6cf9a", "tonalRamp": ["#57431e", "#80642d", "#a6873e", "#c4a960", "#e6cf9a", "#ebd9af", "#f1e4c6", "#f8f2e2"] },
+      "blue": { "role": "tertiary", "displayName": "Town Teal", "canonical": "#35524a", "tonalRamp": ["#10201c", "#1c342d", "#27483f", "#35524a", "#54786d", "#73968b", "#9bb8ac", "#d8e5df"] },
+      "blue-2": { "role": "tertiary", "displayName": "River Blue", "canonical": "#4a7a8c", "tonalRamp": ["#13272e", "#21414c", "#315d6b", "#4a7a8c", "#6797a5", "#87b1bb", "#afd0d4", "#e1eff0"] },
+      "purple": { "role": "tertiary", "displayName": "Seal Purple", "canonical": "#6b5b95", "tonalRamp": ["#201a36", "#332a57", "#493c73", "#6b5b95", "#8779ac", "#a49ac3", "#c4bdd9", "#e7e4ef"] },
+      "line": { "role": "neutral", "displayName": "Ink Line", "canonical": "rgba(43, 35, 32, 0.16)", "tonalRamp": ["rgba(43,35,32,.7)", "rgba(43,35,32,.55)", "rgba(43,35,32,.4)", "rgba(43,35,32,.3)", "rgba(43,35,32,.22)", "rgba(43,35,32,.16)", "rgba(43,35,32,.1)", "rgba(43,35,32,.05)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Town Display", "purpose": "Scene-opening and home statements." },
+      "body": { "displayName": "Archive Serif", "purpose": "Cultural copy, clues, and decisions." },
+      "label": { "displayName": "Working Sans", "purpose": "Sources, counts, metadata, and controls." }
+    },
+    "shadows": [
+      { "name": "ambient-card", "value": "0 10px 30px rgba(43, 35, 32, 0.14)", "purpose": "Default lift for paper cards and forms." },
+      { "name": "primary-lift", "value": "0 6px 18px rgba(181, 64, 47, 0.35)", "purpose": "Active wine-red actions." },
+      { "name": "map-pin", "value": "0 5px 12px rgba(43, 35, 32, 0.24)", "purpose": "Pins above the map." }
+    ],
+    "motion": [
+      { "name": "state-transition", "value": "0.15s ease", "purpose": "Small control hover and selection changes." },
+      { "name": "field-note-in", "value": "0.25s ease-out", "purpose": "Reveal a found clue without disrupting reading order." },
+      { "name": "reduced-motion", "value": "prefers-reduced-motion: reduce", "purpose": "Disable exploration response animation and world movement when requested." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "560px" },
+      { "name": "exploration-mobile", "value": "760px" },
+      { "name": "tablet", "value": "860px" },
+      { "name": "wide", "value": "1100px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action for entering a scene or committing a choice.",
+      "html": "<button class=\"ds-btn-primary\">进入酒镇</button>",
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:11px 20px; border:1px solid var(--red-deep); border-radius:3px; background:linear-gradient(160deg,var(--red),var(--red-deep)); color:#fff; font:15px var(--serif); letter-spacing:3px; cursor:pointer; transition:transform .15s ease,box-shadow .15s ease; } .ds-btn-primary:hover { transform:translateY(-1px); box-shadow:0 6px 16px rgba(43,35,32,.16); } .ds-btn-primary:focus-visible { outline:3px solid var(--red-deep); outline-offset:3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Low-emphasis action used for return, secondary, or utility controls.",
+      "html": "<button class=\"ds-btn-ghost\">返回地图</button>",
+      "css": ".ds-btn-ghost { display:inline-flex; align-items:center; min-height:44px; padding:11px 20px; border:1px solid var(--line); border-radius:3px; background:transparent; color:var(--ink-soft); font:15px var(--serif); cursor:pointer; transition:background .15s ease,border-color .15s ease; } .ds-btn-ghost:hover { background:var(--paper-2); border-color:var(--gold); } .ds-btn-ghost:focus-visible { outline:3px solid var(--red-deep); outline-offset:3px; }"
+    },
+    {
+      "name": "Town Navigation",
+      "kind": "nav",
+      "description": "Shared dark route bar that keeps every page in the same town.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link is-active\" href=\"#\">一日模拟</a><a class=\"ds-nav-link\" href=\"#\">日记</a></nav>",
+      "css": ".ds-nav { display:flex; flex-wrap:wrap; gap:4px; padding:8px; background:#21150f; } .ds-nav-link { display:inline-flex; align-items:center; min-height:44px; padding:10px; color:rgba(244,234,216,.78); text-decoration:none; font:14px var(--serif); } .ds-nav-link:hover { color:#fff; background:rgba(255,255,255,.08); } .ds-nav-link.is-active { color:#fff; background:var(--red); box-shadow:0 2px 10px rgba(181,64,47,.5); } .ds-nav-link:focus-visible { outline:3px solid var(--gold-soft); outline-offset:3px; }"
+    },
+    {
+      "name": "Paper Card",
+      "kind": "card",
+      "refersTo": "paper-card",
+      "description": "Quiet reading and form container with paper-on-paper depth.",
+      "html": "<article class=\"ds-card\"><h3>酒坊</h3><p>米香从蒸笼边慢慢散开。</p></article>",
+      "css": ".ds-card { padding:28px 30px; border:1px solid var(--line); border-radius:16px; background:rgba(255,250,239,.76); color:var(--ink); box-shadow:0 10px 30px rgba(43,35,32,.14); } .ds-card h3 { margin:0 0 8px; font:700 17px/1.6 var(--serif); } .ds-card p { margin:0; font:14px/1.9 var(--serif); color:var(--ink-soft); }"
+    },
+    {
+      "name": "Map Pin",
+      "kind": "custom",
+      "description": "Clickable place marker that opens one of the three investigation scenes.",
+      "html": "<button class=\"ds-pin\"><span>南台酒坊</span><small>2 条线索</small></button>",
+      "css": ".ds-pin { min-height:50px; padding:9px 16px; border:1px solid var(--gold); background:var(--ink); color:var(--paper); box-shadow:0 5px 12px rgba(43,35,32,.24); font:16px var(--serif); cursor:pointer; } .ds-pin small { display:block; margin-top:5px; color:var(--gold-soft); font:11px var(--sans); } .ds-pin:hover,.ds-pin.is-current { background:var(--red-deep); } .ds-pin:focus-visible { outline:3px solid var(--paper); outline-offset:3px; }"
+    },
+    {
+      "name": "Inference Clue",
+      "kind": "chip",
+      "description": "Selectable clue tile used to build one of four deductions.",
+      "html": "<button class=\"ds-clue\"><span>线索 03</span><strong>蒸笼在夜里仍有余温</strong></button>",
+      "css": ".ds-clue { width:100%; min-height:50px; padding:10px 12px; border:1px solid var(--line); background:var(--paper); color:var(--ink); text-align:left; cursor:pointer; } .ds-clue span { display:block; margin-bottom:5px; color:var(--ink-soft); font:11px/1.5 var(--sans); } .ds-clue strong { display:block; font:14px/1.6 var(--serif); } .ds-clue:hover,.ds-clue[aria-pressed=\"true\"] { border-color:var(--red-deep); } .ds-clue[aria-pressed=\"true\"] { background:#f3e6d9; } .ds-clue:focus-visible { outline:3px solid var(--red-deep); outline-offset:3px; }"
+    },
+    {
+      "name": "Hearing Response",
+      "kind": "custom",
+      "description": "A paper choice that closes a night challenge using collected evidence.",
+      "html": "<button class=\"ds-hearing\"><strong>把证据摆上桌面</strong><span>让作坊的时间线重新对齐。</span></button>",
+      "css": ".ds-hearing { display:grid; gap:5px; width:100%; min-height:54px; padding:14px 16px; border:1px solid var(--line); background:var(--paper); color:var(--ink); text-align:left; cursor:pointer; } .ds-hearing strong { font:15px/1.6 var(--serif); } .ds-hearing span { color:var(--ink-soft); font:12px/1.8 var(--sans); } .ds-hearing:hover { border-color:var(--red-deep); background:var(--paper-2); } .ds-hearing:focus-visible { outline:3px solid var(--red-deep); outline-offset:3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A lantern-lit paper town",
+    "overview": "豫章酒镇 extends the established night-town world into a readable, playable cultural-learning surface. Deep brown night, warm paper, rice-wine red, lamp gold, and muted teal keep every route in the same town. The scene is atmospheric at the threshold; the working surface is calm, tactile paper once the visitor starts reading, collecting clues, and making a deduction.\n\nThe exploration route is an interactive one-day simulation: three places, nine clues, four deductions, two evidence slots, and a night challenge that changes the daily outcome. Copy sits beside the action that uses it: destination labels beside map doors, field notes beside clues, and evidence beside the hearing response. The page uses the existing typography and texture system rather than introducing a second product shell.\n\nThe source of truth is `public/css/style.css` for global tokens and shell, `public/css/exploration.css` for the extension, `public/index.html` for the cross-page art direction, and `PRODUCT.md` for product and evidence boundaries. Review captures live at `.impeccable/review/desktop-preview.jpg` and `.impeccable/review/mobile-preview.jpg`.",
+    "keyCharacteristics": ["Paper field notes over an ink-and-lantern town atmosphere.", "Red is reserved for action, selection, and consequential state.", "Navigation, evidence, and inference remain legible at 1280×900 and 390×844."],
+    "rules": [
+      { "name": "The Red-for-Consequence Rule", "body": "Keep red for a choice, a selected state, a meaningful link, or the result of an action; let paper and ink carry routine content.", "section": "colors" },
+      { "name": "The Two-Voice Rule", "body": "Use serif for story and decision text; use sans-serif for metadata, sources, counts, and interface instructions.", "section": "typography" },
+      { "name": "The Layered-Paper Rule", "body": "Use background tone, a quiet line, and a small warm shadow before adding borders or ornament.", "section": "elevation" }
+    ],
+    "dos": ["Do keep the paper, ink, wine red, lamp gold, and town teal tokens as the source of truth in `public/css/style.css`.", "Do place explanatory copy beside the action it supports.", "Do make selected, found, and consequential states visible through deep red plus a tonal paper shift.", "Do preserve the 44px interaction target and the mobile stacking behavior in `public/css/exploration.css`.", "Do keep cultural source labels and fictional story text visually distinct through the serif/sans pairing."],
+    "donts": ["Don't introduce a separate dashboard chrome or a new palette for the exploration route.", "Don't use red as a general decoration or fill routine surfaces with saturated color.", "Don't turn evidence, inference, or hearing choices into dense tables that hide the next action.", "Don't add motion that changes reading order or breaks the reduced-motion behavior already defined in the CSS."]
+  }
+}

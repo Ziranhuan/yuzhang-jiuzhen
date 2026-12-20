@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>豫章酒镇 · 南昌米酒 · 江西酒文化</title>
+  <meta name="description" content="南昌米酒主题小镇：江西酒文化阅读、工艺动画、排序小游戏和知识问答。" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/learning.css" />
+  <link rel="stylesheet" href="css/exploration.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/vendor/three/three.module.min.js",
+        "three/addons/": "/vendor/three/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <!--
+    THESIS: 全站是一座从夜色镇口走进灯下作坊的连续世界，拒绝“电影首页 + 后台内页”的拼接感。
+    OWN-WORLD: 深棕夜镇、酒红行动、暖金灯火与米褐纸墙；山影、雾气、石板路和克制纸面贯穿所有路由。
+    STORY: 访客从首页夜景穿过酒雾门槛进入镇内；功能页仍在同一座镇里完成塑形、模拟、阅读与选择。
+    FIRST VIEWPORT: 首页保持电影式群像；内页以弱化酒镇远景承托仪式化标题，下方自然渐隐为清晰的暖纸操作区。
+    FORM: 既有夜镇视觉系统的跨页面扩展；形象工坊作为“镇中作坊”示范，场景舞台与纸面操作台并置。
+    FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
+  -->
+  <div id="bg-grain" aria-hidden="true"></div>
+  <div id="town-atmosphere" aria-hidden="true">
+    <span class="town-mist town-mist-near"></span>
+    <span class="town-mist town-mist-far"></span>
+    <i class="town-light town-light-left"></i>
+    <i class="town-light town-light-right"></i>
+  </div>
+  <header id="topbar">
+    <a class="brand" href="#/" aria-label="返回豫章酒镇首页">
+      <span class="brand-mark">酒</span>
+      <span class="brand-name">豫章酒镇</span>
+      <span class="brand-sub">南昌米酒 · 江西酒文化</span>
+    </a>
+    <nav id="nav">
+      <a href="#/" data-route="/">首页</a>
+      <a href="#/learn" data-route="/learn">米酒学堂</a>
+      <a href="#/create" data-route="/create">创建居民</a>
+      <a href="#/studio" data-route="/studio">形象工坊</a>
+      <a href="#/signs" data-route="/signs">命签</a>
+      <a href="#/records" data-route="/records">今日记录</a>
+      <a href="#/sim" data-route="/sim">一日模拟</a>
+      <a href="/vote.html" data-route="/vote">人气排行</a>
+      <a href="#/diary" data-route="/diary">日记</a>
+      <a href="#/compare" data-route="/compare">镇报对照</a>
+      <a href="#/result" data-route="/result">今日成果</a>
+    </nav>
+  </header>
+  <main id="app"></main>
+  <footer id="footer">
+    <span>南昌米酒主题 · 小镇人物与剧情为虚构 · 文化知识附来源</span>
+    <span id="footer-meta"></span>
+  </footer>
+  <div id="toast-wrap"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
